@@ -6,7 +6,7 @@
 /*   By: elsalama <elsalama@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:19:52 by elsalama          #+#    #+#             */
-/*   Updated: 2026/12/05 14:35:30 by elsalama         ###   ########.fr       */
+/*   Updated: 2026/12/05 14:39:21 by elsalama         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,4 +23,16 @@ t_node	*create_node(int value)
 	new_node->next = NULL;
 	new_node->previous = NULL;
 	return (new_node);
+}
+
+t_stack	*create_stack()
+{
+	t_stack	*new_stack;
+
+	new_stack = malloc(sizeof(t_stack));
+	if (!new_stack)
+		return (NULL);
+	new_stack->head = NULL;
+	new_stack->size = 0;
+	return (new_stack);
 }
